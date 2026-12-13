@@ -1,0 +1,17 @@
+body {
+    background-color: #f4f7f5;
+}
+
+.card {
+    border-radius: 12px;
+}
+
+.card-header {
+    border-top-left-radius: 12px !important;
+    border-top-right-radius: 12px !important;
+}
+
+.table th,
+.table td {
+    vertical-align: middle;
+}
